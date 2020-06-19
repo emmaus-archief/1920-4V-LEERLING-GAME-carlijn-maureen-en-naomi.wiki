@@ -1,0 +1,1 @@
+Hierin een korte beschrijving van de theorie uit de lessen die wij hebben gebruikt
