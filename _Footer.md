@@ -1,0 +1,1 @@
+Balans: De game is opgebouwd uit verschillende elementen met als thema ruimte kittens. Het doel is om lang mogelijk te overleven. Dit wordt beïnvloed door de keuzes die je in de game maakt. Raakt een vijand jou, dan gaat er als straf een leven weg. Tot slot gaat het ook om je behendigheid om met je muis en spatiebalk tegelijk te spelen.
