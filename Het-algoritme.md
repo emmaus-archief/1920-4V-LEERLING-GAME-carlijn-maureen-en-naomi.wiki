@@ -1,7 +1,7 @@
 Een korte beschrijving van ons gebruikte algoritme om te bepalen wanneer het spel is afgelopen.
 Dit beschrijven wij in stappen.
 
-1. Het spel begint met beginschermen die het spel uitlegd.
+1. Het spel begint met beginschermen die het spel uitlegt.
 2. Er is een speler die te bedienen is met je muis.
 3. Er zijn verschillende vijanden die op verschillende snelheden richting de onderkant van het scherm bewegen.
 4. De speler kan kogels afschieten richting de vijanden door middel van de spatiebalk.
