@@ -11,3 +11,4 @@ Dit beschrijven wij in stappen.
 8. Als de speler wordt geraakt door een vijand gaat er een leven weg, je hebt in totaal 3 levens.
 9. Je moet dus vijanden ontwijken door ze af te schieten of je speler te bewegen.
 10. Als de speler 3 keer is geraakt door een vijand ben je af en is het 'Game Over'.
+11. Bij 'Game Over' kan je weer opnieuw proberen!
